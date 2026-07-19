@@ -1,5 +1,0 @@
-Skipping image OS validation for hb__2c292f2a1d806f6c199c87d9ebb50e89: docker inspect returned 1
-Collecting main service artifacts
-Trial log-report__VE7GNPP failed: No reward file found at jobs\2026-07-20__00-11-26\log-report__VE7GNPP\verifier\reward.txt or jobs\2026-07-20__00-11-26\log-report__VE7GNPP\verifier\reward.json
-Exception RewardFileNotFoundError is in exclude_exceptions, not retrying
-Not retrying trial because the exception is not in include_exceptions or the maximum number of retries has been reached
