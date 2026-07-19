@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 3 items
+
+../tests/test_outputs.py F..                                             [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_criterion_1_total_requests ________________________
+
+    def test_criterion_1_total_requests():
+        """Verify success criterion 1: total_requests matches the access log request count (6)."""
+        data = load_report_data()
+        assert isinstance(data, dict), "report.json must contain a JSON object"
+        assert "total_requests" in data, "missing 'total_requests' key in report"
+>       assert data["total_requests"] == 6, f"expected total_requests=6, got {data['total_requests']}"
+E       AssertionError: expected total_requests=6, got 16
+E       assert 16 == 6
+
+/tests/test_outputs.py:22: AssertionError
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED ../tests/test_outputs.py::test_criterion_2_unique_ips
+PASSED ../tests/test_outputs.py::test_criterion_3_top_path
+FAILED ../tests/test_outputs.py::test_criterion_1_total_requests - AssertionE...
+========================= 1 failed, 2 passed in 0.05s ==========================

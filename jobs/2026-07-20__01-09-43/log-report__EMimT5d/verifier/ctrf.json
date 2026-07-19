@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784489998.458725,
+            "stop": 1784489998.5077033
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_criterion_1_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0011066220000088833,
+                "start": 1784489998.4874048,
+                "stop": 1784489998.502648,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_criterion_1_total_requests():\n        \"\"\"Verify success criterion 1: total_requests matches the access log request count (6).\"\"\"\n        data = load_report_data()\n        assert isinstance(data, dict), \"report.json must contain a JSON object\"\n        assert \"total_requests\" in data, \"missing 'total_requests' key in report\"\n>       assert data[\"total_requests\"] == 6, f\"expected total_requests=6, got {data['total_requests']}\"\nE       AssertionError: expected total_requests=6, got 16\nE       assert 16 == 6\n\n/tests/test_outputs.py:22: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_2_unique_ips",
+                "status": "passed",
+                "duration": 0.0006558729999142088,
+                "start": 1784489998.503005,
+                "stop": 1784489998.5047667,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_criterion_3_top_path",
+                "status": "passed",
+                "duration": 0.0005554609999194327,
+                "start": 1784489998.5050652,
+                "stop": 1784489998.5066886,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
